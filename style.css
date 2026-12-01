@@ -668,3 +668,22 @@ h2 {
     height: 56px;
   }
 }
+
+/* Research highlight photos */
+.highlight-photo {
+  max-width: 420px;
+  margin: 18px 0 0;
+}
+
+.highlight-photo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.highlight-photo figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
