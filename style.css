@@ -365,6 +365,19 @@ h2 {
    EDUCATION
 ========================= */
 
+.education-logos {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.education-logos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .education-entry p {
   margin: 8px 0;
 }
